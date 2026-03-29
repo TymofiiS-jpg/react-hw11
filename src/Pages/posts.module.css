@@ -1,0 +1,22 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 32px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  margin-bottom: 12px;
+}
+
+.link {
+  font-size: 22px;
+  color: #0077ff;
+  text-decoration: none;
+}
